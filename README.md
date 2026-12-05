@@ -36,6 +36,7 @@
 | Project | Description |
 |---|---|
 | [**CV**](https://github.com/alexisvlsch/CV) | My static portfolio — HTML/CSS/JS, dark mode & FR/EN toggle |
+| [**Rugby**](https://github.com/alexisvlsch/rugby-score-tracker) | Rugby score tracker for Top14 and Rugby Wordl Cup|
 
 ### 📊 Stats
 
